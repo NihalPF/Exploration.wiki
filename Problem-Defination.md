@@ -110,6 +110,7 @@ Sl.No | Functions
 </body>
 </html>
 
+### Problem Defination:
 _Design a semi-automatic paper cups crushing machine, which is able to do accurate and hygienic crushing process,It should be portable and user-friendly and should be able to crush atleast two paper cups (regular sized) per minute, budget to build should not exceed Rs. 3000 and it should work for 2 hours continuously.Machine should alert after crushing the cups and store it safely into a disposable bag._
 
 
